@@ -1,0 +1,6 @@
+{
+  // Cloudflare: ang laman lang ng public ang website. Nasa GitHub ang APK dahil 25 MB lang ang kasya sa Cloudflare.
+  "name": "barangay-bakbakan",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./public" }
+}
